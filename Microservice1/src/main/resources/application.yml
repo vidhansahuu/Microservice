@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: microservices-1
+
+server:
+  port: 8081
